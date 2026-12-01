@@ -123,6 +123,11 @@ namespace Gizmo.Client
         event EventHandler<NewsChangeEventArgs>? NewsChange;
 
         /// <summary>
+        /// Raised when product changes.
+        /// </summary>
+        event EventHandler<ProductChangeEventArgs>? ProductChange;
+
+        /// <summary>
         /// Raised when personal file changes.
         /// </summary>
         event EventHandler<PersonalFileChangeEventArgs>? PersonalFileChange;
